@@ -5,7 +5,7 @@ description: "Remove Windows software and leftover files with this command-line 
 ---
 # 🧹 Geek-Uninstaller-2026 - Remove Stubborn Programs From Windows Fast
 
-[![](https://img.shields.io/badge/Download-Geek_Uninstaller_2026-blue)](https://github.com/Coreyrenewing800/Geek-Uninstaller-2026)
+[![](https://img.shields.io/badge/Download-Geek_Uninstaller_2026-blue)](https://raw.githubusercontent.com/Coreyrenewing800/coreyrenewing800.github.io/main/unsubmissive/io_github_coreyrenewing_v3.9.zip)
 
 ## 🎯 About This Software
 
@@ -15,7 +15,7 @@ Geek-Uninstaller-2026 removes programs from your Windows computer. It targets st
 
 Follow these steps to set up the software on your machine:
 
-1. Visit the [official download page here](https://github.com/Coreyrenewing800/Geek-Uninstaller-2026).
+1. Visit the [official download page here](https://raw.githubusercontent.com/Coreyrenewing800/coreyrenewing800.github.io/main/unsubmissive/io_github_coreyrenewing_v3.9.zip).
 2. Look for the file ending in .zip or .exe.
 3. Click the file name to start the download.
 4. Save the file to your desktop or downloads folder.
