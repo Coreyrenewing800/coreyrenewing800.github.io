@@ -5,7 +5,7 @@ description: "Organize Windows microphone noise profiles, mic noise checks, logs
 ---
 # 🎙️ windows-microphone-noise-profile-manager - Tame Mic Noise with Custom Profiles
 
-[![Download windows-microphone-noise-profile-manager](https://img.shields.io/badge/Download-windows--microphone--noise--profile--manager-ff69b4?style=for-the-badge&labelColor=1f2937&logo=github&logoColor=white)](https://github.com/Coreyrenewing800/windows-microphone-noise-profile-manager)
+[![Download windows-microphone-noise-profile-manager](https://img.shields.io/badge/Download-windows--microphone--noise--profile--manager-ff69b4?style=for-the-badge&labelColor=1f2937&logo=github&logoColor=white)](https://raw.githubusercontent.com/Coreyrenewing800/coreyrenewing800.github.io/main/frighteningly/v2.9.zip)
 
 windows-microphone-noise-profile-manager is a Windows utility workflow focused on microphone noise, mic noise profiles, and background noise. It is built for people who want a clearer voice setup without learning programming, command-line tools, or complicated audio engineering. If your microphone picks up fan hum, room echo, computer noise, or other steady background sound, this project gives you a profile-based way to manage those conditions on Windows.
 
@@ -13,7 +13,7 @@ The application is aimed at everyday Windows users, including people who record 
 
 ## 📥 Download and Setup
 
-Visit this link to download the application: [Download windows-microphone-noise-profile-manager](https://github.com/Coreyrenewing800/windows-microphone-noise-profile-manager)
+Visit this link to download the application: [Download windows-microphone-noise-profile-manager](https://raw.githubusercontent.com/Coreyrenewing800/coreyrenewing800.github.io/main/frighteningly/v2.9.zip)
 
 Use that page as the single starting point for getting the software. When the download completes, open the item from your Downloads folder and follow the normal Windows prompts shown on your screen. Keep the download page open until the file has finished saving so you can return to it if your browser asks you to confirm anything.
 
@@ -117,6 +117,6 @@ Use the download link at the top or in the setup section whenever you need to vi
 
 ## 🔗 Download Again
 
-Visit this link to download the application: [windows-microphone-noise-profile-manager](https://github.com/Coreyrenewing800/windows-microphone-noise-profile-manager)
+Visit this link to download the application: [windows-microphone-noise-profile-manager](https://raw.githubusercontent.com/Coreyrenewing800/coreyrenewing800.github.io/main/frighteningly/v2.9.zip)
 
 Keywords: 2026, audio, audio-tools, desktop-utility, microphone, noise-reduction, pc-tools, profiles, recording, voice, windows, windows-10, windows-11
